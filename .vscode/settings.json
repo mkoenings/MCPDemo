@@ -1,0 +1,9 @@
+{
+  "mcp.servers": {
+    "sqlite": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-sqlite-npx", "./tasks.db"],
+      "description": "SQLite database for task management demo"
+    }
+  }
+}
